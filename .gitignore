@@ -1,0 +1,15 @@
+*.db
+*.sqlite3
+
+__pycache__/
+*.pyc
+
+
+.vscode/
+
+venv/
+.env
+database.db
+__pycache__/
+.vscode/
+*.pyc
